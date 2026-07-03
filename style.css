@@ -1,0 +1,1076 @@
+/* ===========================================
+   GOOGLE FONT
+=========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================================
+   RESET
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#080814;
+    overflow-x:hidden;
+    overflow-y:auto;
+    color:white;
+}
+
+/* ===========================================
+   PAGES
+=========================================== */
+
+.page{
+    position:fixed;
+    inset:0;
+
+    display:none;
+
+    width:100%;
+    height:100dvh;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:40px 20px;
+
+    animation:fade .8s;
+
+    z-index:1;
+    visibility:hidden;
+    opacity:0;
+}
+
+.page.active{
+    display:flex;
+    z-index:100;
+    visibility:visible;
+    opacity:1;
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:scale(.97);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+/* ===========================================
+   STARS
+=========================================== */
+
+#stars{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+z-index:-5;
+
+background:#080814;
+
+overflow:hidden;
+
+}
+
+.star{
+
+position:absolute;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+50%{
+
+opacity:.2;
+
+}
+
+}
+
+/* ===========================================
+   HEARTS
+=========================================== */
+
+#hearts{
+
+position:fixed;
+
+width:100%;
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-4;
+
+}
+
+.heart{
+
+position:absolute;
+
+bottom:-50px;
+
+font-size:20px;
+
+animation:floatHeart linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================================
+   PASSWORD CARD
+=========================================== */
+
+.card{
+
+width:430px;
+
+padding:30px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:
+
+0 0 30px rgba(255,0,120,.15);
+
+text-align:center;
+
+}
+
+/* ===========================================
+   PHOTO
+=========================================== */
+
+.imageBox{
+
+    width:200px;
+    height:200px;
+
+    margin:20px auto;
+
+    padding:10px;
+
+    background:linear-gradient(135deg,#ff4d88,#ff99cc,#ffffff);
+
+    border-radius:23px;
+
+    box-shadow:
+        0 0 20px rgba(255,77,136,.4),
+        0 0 50px rgba(255,77,136,.3);
+
+    transition:0.4s;
+
+}
+
+.imageBox:hover{
+
+    transform:scale(1.05);
+
+}
+
+.imageBox img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:4px solid white;
+
+}
+
+/* ===========================================
+   TITLE
+=========================================== */
+
+.card h1{
+
+margin-top:25px;
+
+font-size:34px;
+
+color:#ff80b3;
+
+text-shadow:
+
+0 0 15px #ff4d88;
+
+}
+
+/* ===========================================
+   TEXT
+=========================================== */
+
+.card p{
+
+margin:20px 0;
+
+line-height:28px;
+
+color:#f0f0f0;
+
+}
+
+/* ===========================================
+   INPUT
+=========================================== */
+
+input{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+outline:none;
+
+border-radius:50px;
+
+background:rgba(255,255,255,.15);
+
+color:white;
+
+font-size:16px;
+
+margin-bottom:20px;
+
+}
+
+input::placeholder{
+
+color:#ddd;
+
+}
+
+/* ===========================================
+   BUTTON
+=========================================== */
+
+button{
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+font-size:16px;
+
+font-weight:bold;
+
+background:linear-gradient(45deg,#ff4d88,#ff7ab6);
+
+color:white;
+
+transition:.4s;
+
+box-shadow:
+
+0 10px 25px rgba(255,77,136,.35);
+
+}
+
+button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:
+
+0 15px 35px rgba(255,77,136,.5);
+
+}
+
+/* ===========================================
+   ERROR
+=========================================== */
+
+#error{
+
+margin-top:15px;
+
+font-weight:bold;
+
+color:#ff7070;
+
+}
+
+/* ===========================================
+   SHAKE
+=========================================== */
+
+.shake{
+
+animation:shake .4s;
+
+}
+
+@keyframes shake{
+
+0%{transform:translateX(0);}
+25%{transform:translateX(-8px);}
+50%{transform:translateX(8px);}
+75%{transform:translateX(-8px);}
+100%{transform:translateX(0);}
+
+}
+
+/* ===========================================
+   BIRTHDAY PAGE
+=========================================== */
+
+#birthdayPage{
+
+    background:linear-gradient(135deg,#13051f,#240a3d,#39115c);
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.birthday{
+
+    width:90%;
+    max-width:900px;
+
+}
+
+#birthdayTitle{
+
+    font-size:75px;
+
+    color:#fff;
+
+    text-shadow:
+    0 0 10px #ff4d88,
+    0 0 20px #ff4d88,
+    0 0 40px #ff4d88,
+    0 0 70px #ff4d88;
+
+    margin-bottom:30px;
+
+    min-height:90px;
+
+}
+
+.birthday h2{
+
+    font-size:30px;
+
+    color:#ffd6f0;
+
+    margin-bottom:40px;
+
+}
+
+#birthdayNext{
+
+    margin-top:30px;
+
+}
+
+/* ===========================================
+   LOVE LETTER PAGE
+=========================================== */
+
+#letterPage{
+
+    background:linear-gradient(135deg,#19091f,#2b1338);
+
+}
+
+.letter{
+
+    width:80%;
+
+    max-width:900px;
+
+    background:#fffdf7;
+
+    color:#333;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    position:relative;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.45);
+
+}
+
+/* Paper shine animation */
+
+.letter::before{
+
+content:"";
+
+position:absolute;
+
+top:-120%;
+
+left:-30%;
+
+width:180px;
+
+height:300%;
+
+background:rgba(255,255,255,.35);
+
+transform:rotate(25deg);
+
+animation:shine 6s linear infinite;
+
+}
+
+@keyframes shine{
+
+100%{
+
+left:150%;
+
+}
+
+}
+
+.letter h1{
+
+text-align:center;
+
+font-size:42px;
+
+color:#ff4d88;
+
+margin-bottom:35px;
+
+}
+
+#letterContent{
+
+font-size:21px;
+
+line-height:40px;
+
+white-space:pre-line;
+
+min-height:300px;
+
+}
+
+#letterNext{
+
+display:block;
+
+margin:40px auto 0;
+
+}
+
+/* ===========================================
+   GALLERY PAGE
+=========================================== */
+
+#galleryPage{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+
+    width:100%;
+    min-height:100dvh;
+
+    padding:30px 20px 50px;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+    background:#080814;
+}
+
+#galleryPage h1{
+    width:100%;
+    text-align:center;
+
+    font-size:55px;
+    color:#ff8ec3;
+    text-shadow:0 0 20px #ff4d88;
+
+    margin:0 0 35px 0;
+}
+
+#galleryNext{
+    margin:40px 0 20px;
+}
+
+/* ===========================================
+   POLAROID GALLERY
+==============================================*/
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(220px,1fr));
+    justify-content:center;
+    justify-items:center;
+    align-items:start;
+    gap:40px;
+    width:100%;
+    max-width:1100px;
+    margin:0 auto;
+}
+
+.gallery img{
+    width:220px;
+    height:300px;
+    object-fit:cover;
+    background:#fff;
+    padding:10px 10px 40px;
+    border-radius:8px;
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+    transition:.5s;
+    cursor:pointer;
+    display:block;
+}
+
+.photo-card:hover{
+
+transform:scale(1.08);
+
+box-shadow:
+
+0 0 30px rgba(255,77,136,.5);
+
+}
+
+.gallery img:nth-child(1){
+
+transform:rotate(-6deg);
+
+}
+
+.gallery img:nth-child(2){
+
+transform:rotate(5deg);
+
+}
+
+.gallery img:nth-child(3){
+
+transform:rotate(-4deg);
+
+}
+
+.gallery img:nth-child(4){
+
+transform:rotate(4deg);
+
+}
+
+.gallery img:nth-child(5){
+
+transform:rotate(-5deg);
+
+}
+
+.gallery img:nth-child(6){
+
+transform:rotate(6deg);
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.08) rotate(0deg);
+
+box-shadow:
+
+0 0 30px rgba(255,77,136,.45);
+
+}
+
+/* ===========================================
+   GALLERY BUTTON
+=========================================== */
+
+#galleryNext{
+
+margin-top:35px;
+
+margin-bottom:25px;
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:900px){
+
+.gallery{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+#birthdayTitle{
+
+font-size:50px;
+
+}
+
+.letter{
+
+width:90%;
+
+padding:30px;
+
+}
+
+}
+
+@media (max-width:600px){
+
+    #galleryPage{
+        padding:25px 15px 50px;
+    }
+
+    #galleryPage h1{
+        font-size:34px;
+        margin-bottom:30px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+        justify-items:center;
+        gap:45px;
+    }
+
+    .gallery img{
+        width:180px;
+        height:260px;
+    }
+
+    #galleryNext{
+        margin-top:40px;
+        margin-bottom:20px;
+    }
+
+    #birthdayTitle{
+        font-size:36px;
+    }
+
+    .letter h1{
+        font-size:30px;
+    }
+
+    #letterContent{
+        font-size:17px;
+        line-height:32px;
+    }
+}
+
+/* ===========================================
+   QUESTION PAGE
+=========================================== */
+
+#questionPage{
+
+    background:linear-gradient(135deg,#18081f,#2d0d40,#40125c);
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.question{
+
+    width:90%;
+    max-width:800px;
+
+}
+
+.question h1{
+
+    font-size:55px;
+
+    color:#ff8ac2;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 0 15px #ff4d88,
+    0 0 30px #ff4d88;
+
+}
+
+.question h2{
+
+    font-size:28px;
+
+    margin:20px 0;
+
+    color:#ffffff;
+
+}
+
+.btns{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:50px;
+
+    flex-wrap:wrap;
+
+}
+
+#yesBtn{
+
+    background:linear-gradient(45deg,#ff4081,#ff7ab6);
+
+}
+
+#yesBtn:hover{
+
+    transform:scale(1.1);
+
+}
+
+#noBtn{
+
+    background:#444;
+
+    position:relative;
+
+}
+
+#noBtn:hover{
+
+    background:#666;
+
+}
+
+/* ===========================================
+   POPUP
+=========================================== */
+
+#popup{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.8);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.popupCard{
+
+    width:420px;
+
+    background:white;
+
+    color:#333;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    animation:popup .5s ease;
+
+}
+
+@keyframes popup{
+
+0%{
+
+transform:scale(.5);
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+opacity:1;
+
+}
+
+}
+
+#emoji{
+
+font-size:80px;
+
+margin-bottom:20px;
+
+animation:heartBeat 1s infinite;
+
+}
+
+@keyframes heartBeat{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.2);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+.popupCard h2{
+
+font-size:35px;
+
+margin-bottom:20px;
+
+color:#ff4d88;
+
+}
+
+.popupCard p{
+
+font-size:20px;
+
+line-height:35px;
+
+margin-bottom:30px;
+
+}
+
+/* ===========================================
+   FIREWORK CANVAS
+=========================================== */
+
+#fireworks{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+z-index:9998;
+
+}
+
+/* ===========================================
+   GLOW EFFECT
+=========================================== */
+
+.glow{
+
+animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+box-shadow:
+0 0 15px #ff4d88;
+
+}
+
+to{
+
+box-shadow:
+0 0 35px #ff4d88,
+0 0 60px #ff4d88;
+
+}
+
+}
+
+/* ===========================================
+   FLOATING ANIMATION
+=========================================== */
+
+.float{
+
+animation:floating 3s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:768px){
+
+.question h1{
+
+font-size:36px;
+
+}
+
+.question h2{
+
+font-size:22px;
+
+}
+
+.popupCard{
+
+width:90%;
+
+padding:25px;
+
+}
+
+.popupCard h2{
+
+font-size:28px;
+
+}
+
+.popupCard p{
+
+font-size:18px;
+
+}
+
+.btns{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+button{
+
+width:220px;
+
+}
+
+}
